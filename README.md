@@ -11,11 +11,11 @@ A containerized B2B Quotation Engine built to automate and standardize complex p
 ---
 
 ### System Interface
-![Quotation Interface](images/ui-result.png)
+![Quotation Interface](ui-result.png)
 *Automated quotation generation applying tiered discount logic to baseline material costs.*
 
 ### API Architecture
-![FastAPI Swagger Docs](images/api-docs.png)
+![FastAPI Swagger Docs](api-docs.png)
 *RESTful API architecture with strict Pydantic payload validation.*
 
 ---
